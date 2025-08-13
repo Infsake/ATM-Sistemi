@@ -1,0 +1,14 @@
+C:\Users\gsm\Desktop\ders6\bin\Debug\net9.0\ders6.exe
+C:\Users\gsm\Desktop\ders6\bin\Debug\net9.0\ders6.deps.json
+C:\Users\gsm\Desktop\ders6\bin\Debug\net9.0\ders6.runtimeconfig.json
+C:\Users\gsm\Desktop\ders6\bin\Debug\net9.0\ders6.dll
+C:\Users\gsm\Desktop\ders6\bin\Debug\net9.0\ders6.pdb
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.AssemblyInfoInputs.cache
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.AssemblyInfo.cs
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.csproj.CoreCompileInputs.cache
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.dll
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\refint\ders6.dll
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.pdb
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ders6.genruntimeconfig.cache
+C:\Users\gsm\Desktop\ders6\obj\Debug\net9.0\ref\ders6.dll
